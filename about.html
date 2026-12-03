@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About — Your City Press</title>
+<meta name="description" content="About Your City Press, an independent publisher of books for people who build, and how the Bound Bricks books are made.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='4' y='22' width='56' height='34' rx='5' fill='%23C8372D'/%3E%3Crect x='12' y='12' width='10' height='12' rx='3' fill='%23C8372D'/%3E%3Crect x='27' y='12' width='10' height='12' rx='3' fill='%23C8372D'/%3E%3Crect x='42' y='12' width='10' height='12' rx='3' fill='%23C8372D'/%3E%3C/svg%3E"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet"><style>
+:root{
+  --paper:#FFFDF7; --ink:#20242E; --muted:#5B6270; --line:#E8E2D4;
+  --red:#C8372D; --yellow:#F5B921; --blue:#2E6FB7; --green:#3E8E4F;
+  --card:#FFFFFF; --soft:#FAF5E9;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:'Archivo',system-ui,-apple-system,'Segoe UI',sans-serif;
+  font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+img{max-width:100%}
+a{color:var(--blue)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header.site{border-bottom:1px solid var(--line);background:var(--paper);
+  position:sticky;top:0;z-index:50}
+.nav{display:flex;align-items:center;gap:26px;padding:14px 0;flex-wrap:wrap}
+.nav .brand{font-weight:800;font-size:1.25rem;color:var(--ink);text-decoration:none;letter-spacing:.2px}
+.nav nav{margin-left:auto;display:flex;gap:22px;flex-wrap:wrap}
+.nav nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:.98rem}
+.nav nav a:hover{color:var(--red)}
+.btn{display:inline-block;background:var(--red);color:#fff !important;
+  padding:12px 22px;border-radius:10px;font-weight:700;text-decoration:none;border:0;cursor:pointer}
+.btn:hover{background:#A92E25}
+.btn.ghost{background:transparent;color:var(--ink) !important;border:2px solid var(--ink)}
+.btn.blue{background:var(--blue)} .btn.blue:hover{background:#255A94}
+.hero{padding:64px 0 30px;text-align:left}
+.hero h1{font-size:clamp(2.4rem,6vw,4.2rem);line-height:1.04;margin:0 0 18px;font-weight:800;letter-spacing:-.5px}
+.hero p.lede{font-size:1.28rem;color:var(--muted);max-width:44rem;margin:0 0 26px}
+.stats{display:flex;gap:14px;flex-wrap:wrap;margin:34px 0 6px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:16px 20px;min-width:140px}
+.stat b{display:block;font-size:1.7rem;line-height:1.1}
+.stat span{color:var(--muted);font-size:.92rem}
+section{padding:44px 0}
+h2{font-size:clamp(1.6rem,3.4vw,2.3rem);margin:0 0 10px;line-height:1.15}
+.sub{color:var(--muted);max-width:46rem;margin:0 0 26px}
+.covers-row{display:flex;gap:22px;flex-wrap:wrap}
+.cover-card{width:200px}
+.cover-card img{width:100%;border-radius:6px;box-shadow:0 10px 28px rgba(32,36,46,.18);display:block}
+.cover-card .t{font-weight:700;margin-top:10px;font-size:.98rem;line-height:1.3}
+.cover-card .m{color:var(--muted);font-size:.88rem}
+.badge{display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.6px;
+  text-transform:uppercase;padding:3px 9px;border-radius:999px;color:#fff;vertical-align:middle}
+.badge.junior{background:var(--green)} .badge.everyone{background:var(--blue)} .badge.advanced{background:var(--red)}
+.levels{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.level-card{background:var(--card);border:1px solid var(--line);border-top:6px solid var(--blue);
+  border-radius:14px;padding:24px}
+.level-card.junior{border-top-color:var(--green)} .level-card.advanced{border-top-color:var(--red)}
+.level-card h3{margin:0 0 8px;font-size:1.3rem}
+.level-card p{margin:0;color:var(--muted)}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.feature{background:var(--soft);border-radius:14px;padding:22px}
+.feature h3{margin:0 0 6px;font-size:1.08rem}
+.feature p{margin:0;color:var(--muted);font-size:.97rem}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin:8px 0 30px}
+.filters button{font:inherit;font-weight:700;padding:9px 18px;border-radius:999px;
+  border:2px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+.filters button.on{background:var(--ink);color:#fff}
+.vol-block{margin:0 0 46px}
+.vol-block>h3{font-size:1.45rem;margin:0 0 4px}
+.vol-block>.volsub{color:var(--muted);margin:0 0 20px}
+.chapter{margin:0 0 30px}
+.chapter h4{margin:0 0 2px;font-size:1.15rem}
+.chapter .blurb{color:var(--muted);margin:0 0 14px;max-width:46rem}
+.book-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:22px}
+.book{background:none;border:0;padding:0;text-align:left;cursor:pointer;font:inherit}
+.book img{width:100%;border-radius:6px;box-shadow:0 8px 22px rgba(32,36,46,.16);display:block;
+  transition:transform .15s ease}
+.book:hover img{transform:translateY(-4px)}
+.book .t{font-weight:700;margin-top:9px;font-size:.95rem;line-height:1.3;color:var(--ink)}
+.book .m{margin-top:3px}
+dialog{border:0;border-radius:16px;padding:0;max-width:640px;width:calc(100% - 32px);
+  box-shadow:0 30px 80px rgba(0,0,0,.35)}
+dialog::backdrop{background:rgba(24,26,34,.55)}
+.modal-in{display:grid;grid-template-columns:200px 1fr;gap:22px;padding:24px}
+.modal-in img{width:100%;border-radius:6px;box-shadow:0 8px 22px rgba(32,36,46,.2)}
+.modal-in h3{margin:2px 0 8px;font-size:1.35rem;line-height:1.2}
+.modal-in p{color:var(--muted);margin:0 0 10px;font-size:.97rem}
+.modal-in .facts{color:var(--ink);font-size:.92rem;font-weight:600}
+.modal-x{position:absolute;top:10px;right:14px;background:none;border:0;font-size:1.5rem;cursor:pointer;color:var(--muted)}
+@media(max-width:560px){.modal-in{grid-template-columns:1fr}.modal-in img{max-width:220px}}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:16px 20px;margin:0 0 12px}
+.faq summary{font-weight:700;cursor:pointer}
+.faq p{color:var(--muted);margin:10px 0 2px}
+footer.site{border-top:1px solid var(--line);margin-top:30px;padding:34px 0 44px;color:var(--muted);font-size:.94rem}
+footer.site a{color:var(--ink)}
+.foot-grid{display:flex;gap:30px;flex-wrap:wrap;justify-content:space-between}
+.peek{display:grid;grid-template-columns:1.2fr .8fr;gap:22px;align-items:start}
+.peek img{border-radius:8px;box-shadow:0 10px 28px rgba(32,36,46,.16);width:100%}
+@media(max-width:760px){.peek{grid-template-columns:1fr}}
+.note{background:#FFF6DE;border:1px solid #F0DFA6;border-radius:12px;padding:16px 20px}
+
+body{font-family:'Archivo',system-ui,sans-serif}
+h1,h2,.brand,.serif{font-family:'Fraunces',Georgia,serif}
+.hero h1{font-weight:600}
+.kicker{font-weight:800;letter-spacing:2.5px;text-transform:uppercase;color:var(--red);font-size:.8rem;margin:0 0 14px}
+</style></head><body>
+<header class="site"><div class="wrap nav">
+<a class="brand" href="index.html">Your City Press</a>
+<nav><a href="index.html">Home</a><a href="catalog.html">The Library</a><a href="about.html">About</a><a href="about.html#contact">Contact</a></nav>
+</div></header>
+
+<main class="wrap">
+<div class="hero" style="padding-bottom:6px">
+  <p class="kicker">About the press</p>
+  <h1>A small press with<br>a builder's standards.</h1>
+  <p class="lede">Your City Press is an independent publisher founded in 2026 — the publishing imprint of 316 Enterprises LLC. We publish one line today, and we publish it properly.</p>
+</div>
+
+<section>
+  <h2>What we make</h2>
+  <p class="sub" style="max-width:52rem">Bound Bricks is a library of coloring books for people who love building bricks. Every design in every book is constructed from literal brick elements — the forms are stacked, coursed and studded the way a real build is — and every book is built to the same architecture: 50 original designs on right-hand pages, a designed pattern on the back of every page (never a black page), a color test page, and a closing page that thanks the builder. One series design, one format, one standard, from the Junior shelf to the Advanced.</p>
+  <div class="features">
+    <div class="feature"><h3>Drawn brick by brick</h3><p>No clip art and no shortcuts: if a form could not be built from real generic pieces, it does not go in the book.</p></div>
+    <div class="feature"><h3>Checked page by page</h3><p>Every book passes a full independent verification — every page measured, every cover read at full size — before it is called finished.</p></div>
+    <div class="feature"><h3>Levels you can trust</h3><p>Junior, Everyone and Advanced are measured standards, not marketing words: each book's intricacy is counted and held to its band.</p></div>
+    <div class="feature"><h3>Independent, proudly</h3><p>Bound Bricks is an independent series for brick fans. All bricks shown are generic bricks; the books are not affiliated with any toy company.</p></div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p class="sub">For launch news, review copies, bookseller and library enquiries, or anything about the books:<br><br>
+  <a class="btn" href="mailto:hello@yourcitypress.com">hello@yourcitypress.com</a></p>
+  <p class="sub">The books themselves live at <a href="https://boundbricks.com">boundbricks.com</a>.</p>
+</section>
+</main>
+
+<footer class="site"><div class="wrap foot-grid">
+<div><strong style="color:var(--ink)">Your City Press</strong><br>
+An independent publisher of books for people who build.<br>
+The publishing imprint of 316 Enterprises LLC.</div>
+<div>Bound Bricks lives at <a href="https://boundbricks.com">boundbricks.com</a><br>
+Contact: <a href="mailto:hello@yourcitypress.com">hello@yourcitypress.com</a></div>
+<div>© 2026 Your City Press. All rights reserved.</div>
+</div></footer>
+</body></html>
