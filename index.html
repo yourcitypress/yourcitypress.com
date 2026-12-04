@@ -3,7 +3,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Your City Press — Books for People Who Build</title>
 <meta name="description" content="Your City Press is an independent publisher of books for people who build — home of Bound Bricks, the brick-built coloring book library.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='4' y='22' width='56' height='34' rx='5' fill='%23C8372D'/%3E%3Crect x='12' y='12' width='10' height='12' rx='3' fill='%23C8372D'/%3E%3Crect x='27' y='12' width='10' height='12' rx='3' fill='%23C8372D'/%3E%3Crect x='42' y='12' width='10' height='12' rx='3' fill='%23C8372D'/%3E%3C/svg%3E"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet"><style>
+<link rel="icon" type="image/png" href="assets/your-city-press-mark.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet"><style>
 :root{
   --paper:#FFFDF7; --ink:#20242E; --muted:#5B6270; --line:#E8E2D4;
   --red:#C8372D; --yellow:#F5B921; --blue:#2E6FB7; --green:#3E8E4F;
@@ -21,6 +21,12 @@ header.site{border-bottom:1px solid var(--line);background:var(--paper);
   position:sticky;top:0;z-index:50}
 .nav{display:flex;align-items:center;gap:26px;padding:14px 0;flex-wrap:wrap}
 .nav .brand{font-weight:800;font-size:1.25rem;color:var(--ink);text-decoration:none;letter-spacing:.2px}
+.nav .brand img{height:48px;width:auto;display:block}
+.form-grid{display:grid;gap:14px;max-width:560px}
+.form-grid label{font-weight:700;font-size:.95rem;display:grid;gap:6px}
+.form-grid input,.form-grid select,.form-grid textarea{font:inherit;padding:11px 13px;border:2px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
+.post{border-bottom:1px solid var(--line);padding:26px 0}
+.post .date{color:var(--muted);font-size:.9rem;font-weight:700;letter-spacing:.4px;text-transform:uppercase}
 .nav nav{margin-left:auto;display:flex;gap:22px;flex-wrap:wrap}
 .nav nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:.98rem}
 .nav nav a:hover{color:var(--red)}
@@ -103,8 +109,8 @@ h1,h2,.brand,.serif{font-family:'Fraunces',Georgia,serif}
 .kicker{font-weight:800;letter-spacing:2.5px;text-transform:uppercase;color:var(--red);font-size:.8rem;margin:0 0 14px}
 </style></head><body>
 <header class="site"><div class="wrap nav">
-<a class="brand" href="index.html">Your City Press</a>
-<nav><a href="index.html">Home</a><a href="catalog.html">The Library</a><a href="about.html">About</a><a href="about.html#contact">Contact</a></nav>
+<a class="brand" href="index.html"><img src="assets/your-city-press-logo.png" alt="Your City Press"></a>
+<nav><a href="index.html">Home</a><a href="catalog.html">The Library</a><a href="line.html">The Line</a><a href="booksellers.html">Booksellers &amp; Licensing</a><a href="press.html">Press</a><a href="news.html">News</a><a href="contact.html">Contact</a></nav>
 </div></header>
 
 <main class="wrap">
@@ -147,7 +153,13 @@ h1,h2,.brand,.serif{font-family:'Fraunces',Georgia,serif}
 </section>
 
 <section>
-  <div class="note"><strong>Where to buy:</strong> the Bound Bricks library is rolling out on Amazon now — titles appear there volume by volume through the launch. For launch news, review copies, or bookseller enquiries, write to <a href="mailto:hello@yourcitypress.com">hello@yourcitypress.com</a>.</div>
+  <div class="note"><strong>Where to buy:</strong> every book is $9.99 at the Bound Bricks store — <a href="https://boundbricks.com">boundbricks.com</a> — printed to order and shipped to your door; the store opens shortly. Titles are also rolling out on Amazon as they post. For review copies or bookseller enquiries, write to <a href="mailto:hello@yourcitypress.com">hello@yourcitypress.com</a>.</div>
+</section>
+
+<section>
+  <h2>Try nine pages, free</h2>
+  <p class="sub">The Bound Bricks sample pack holds nine real pages from the library — three at each level — ready to print and color tonight. Take the pack, and join the press list for new-volume news in the same step.</p>
+  <p><a class="btn blue" href="assets/sample-pack/bound-bricks-sample-pack.pdf">Download the free sample pack (PDF)</a>&nbsp;&nbsp;<a class="btn ghost" href="contact.html#list">Join the mailing list</a></p>
 </section>
 </main>
 
@@ -155,8 +167,9 @@ h1,h2,.brand,.serif{font-family:'Fraunces',Georgia,serif}
 <div><strong style="color:var(--ink)">Your City Press</strong><br>
 An independent publisher of books for people who build.<br>
 The publishing imprint of 316 Enterprises LLC.</div>
-<div>Bound Bricks lives at <a href="https://boundbricks.com">boundbricks.com</a><br>
-Contact: <a href="mailto:hello@yourcitypress.com">hello@yourcitypress.com</a></div>
+<div><a href="line.html">The Bound Bricks line</a> · <a href="booksellers.html">Booksellers &amp; licensing</a><br>
+<a href="press.html">Press &amp; media</a> · <a href="news.html">News</a> · <a href="contact.html">Contact</a><br>
+Bound Bricks lives at <a href="https://boundbricks.com">boundbricks.com</a> · <a href="mailto:hello@yourcitypress.com">hello@yourcitypress.com</a></div>
 <div>© 2026 Your City Press. All rights reserved.</div>
 </div></footer>
 </body></html>
